@@ -1,0 +1,5 @@
+%USERPROFILE%\Documents\Projects
+%USERPROFILE%\Documents\Notes
+%USERPROFILE%\Pictures
+%USERPROFILE%\Desktop\Important
+%USERPROFILE%\Work

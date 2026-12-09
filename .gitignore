@@ -1,0 +1,9 @@
+# Your own list of folders (copy it from config/ORIGENS.example.txt)
+config/ORIGENS.txt
+# Local tests and Python cache
+proves/
+__pycache__/
+*.pyc
+# Backups never go into the repository
+*.zip
+*.sha256
