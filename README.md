@@ -50,7 +50,7 @@ Good question to ask. Read the files (they are short), or use a repository secur
 
 ## Status
 
-Tested on my own PC (Windows, December 2026). Not tested on other machines.
+The backup was tested on my own PC (December 2026). The maintenance scripts come from versions I use on my PC; this version adds small fixes. Not tested on other machines.
 
 ## License
 
